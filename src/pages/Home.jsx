@@ -15,7 +15,7 @@ const Home = () => {
             </h1>
             <p className="hero-subtitle">
               Leveraging 15 years of award-winning game creation and 7 years of
-              deep blockchain expertise to build your next project
+              blockchain expertise to build your next project
             </p>
             <div className="hero-actions">
               <Link to="/contact" className="btn btn-primary">
@@ -56,8 +56,8 @@ const Home = () => {
               <div className="service-icon">🎮</div>
               <h3>Web3 & Blockchain Games</h3>
               <p>
-                7 years of blockchain expertise with zero exploits. ERC-1155,
-                KAP20, custom indexing, and GameFi integration.
+                7 years of blockchain expertise. ERC-1155, KAP20, custom
+                indexing, and GameFi integration.
               </p>
               <Link to="/services#web3" className="learn-more">
                 Learn More →

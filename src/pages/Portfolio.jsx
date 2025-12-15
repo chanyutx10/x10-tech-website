@@ -24,8 +24,8 @@ const Portfolio = () => {
       ],
       highlights: [
         "5 years live service",
-        "Zero exploits",
         "Bitkub Chain integration",
+        "Production-ready security",
       ],
       techStack: [
         "Unity",

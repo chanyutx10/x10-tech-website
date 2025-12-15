@@ -40,8 +40,8 @@ const About = () => {
                 <p>
                   We embraced blockchain technology 6-7 years ago, becoming
                   early pioneers in Web3 gaming. Our Morning Moon Village has
-                  maintained 5 years of live service with zero exploits, proving
-                  our commitment to security and quality.
+                  maintained 5 years of live service, proving our commitment to
+                  security and quality.
                 </p>
               </div>
 

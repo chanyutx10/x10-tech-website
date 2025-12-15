@@ -7,7 +7,7 @@ A modern, professional B2B website showcasing X10/Extends Interactive' 15 years 
 This static website serves as a comprehensive B2B portal highlighting:
 
 - Game development services (Unity, mobile, console, PC, Web)
-- Web3 & Blockchain expertise (7 years, zero exploits)
+- Web3 & Blockchain expertise (7 years of proven experience)
 - Award-winning portfolio (So Many Me, A.R.E.S., Morning Moon Village)
 - Professional outsourcing services for game studios and publishers
 
@@ -107,7 +107,7 @@ The website emphasizes:
 
 - **15 years** of game development experience
 - **7 years** of Web3/blockchain expertise
-- **5 years** of live service with **zero exploits**
+- **5 years** of proven live service experience
 - Multiple platform expertise (PC, Console, Mobile, Web)
 - Award-winning portfolio (Unity Showcase, 90%+ Steam ratings)
 - Bangkok-based team with global time zone flexibility

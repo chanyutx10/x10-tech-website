@@ -192,7 +192,7 @@ const Contact = () => {
                 <ul>
                   <li>✓ 15 years of game development experience</li>
                   <li>✓ 7 years of Web3 & blockchain expertise</li>
-                  <li>✓ 5 years live service with zero exploits</li>
+                  <li>✓ 5 years of proven live service experience</li>
                   <li>✓ Award-winning portfolio</li>
                   <li>✓ Senior engineering team</li>
                   <li>✓ Flexible engagement models</li>
@@ -261,8 +261,8 @@ const Contact = () => {
               <p>
                 We follow "Developers own the test" philosophy, supported by
                 dedicated QA. For blockchain projects, we partner with chain
-                developers for code reviews and have maintained 5 years of live
-                service with zero exploits.
+                developers for code reviews and maintain rigorous security
+                standards with 5 years of proven live service.
               </p>
             </div>
           </div>

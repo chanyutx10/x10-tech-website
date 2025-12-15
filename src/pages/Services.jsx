@@ -33,8 +33,8 @@ const Services = () => {
             <span className="service-badge">🎮 Web3 & Blockchain</span>
             <h2>Web3 & Blockchain Game Development</h2>
             <p className="lead">
-              7 years of deep blockchain expertise with zero exploits in 5 years
-              of live service
+              7 years of blockchain expertise with proven live service
+              experience
             </p>
           </div>
 
@@ -42,8 +42,8 @@ const Services = () => {
             <div className="feature-box">
               <h3>🛡️ Security First</h3>
               <p>
-                5 years of live service with zero exploits. We partner with
-                chain developers for rigorous code reviews and audits.
+                5 years of proven live service experience. We partner with chain
+                developers for rigorous code reviews and audits.
               </p>
             </div>
 
@@ -51,7 +51,7 @@ const Services = () => {
               <h3>⛓️ Deep Expertise</h3>
               <p>
                 6-7 years of experience specializing in EVM-compatible chains
-                and Bitkub Chain (KAP20).
+                and Bitkub Chain.
               </p>
             </div>
 
