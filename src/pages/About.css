@@ -1,0 +1,302 @@
+.company-story {
+  background: white;
+  padding: 80px 0;
+}
+
+.story-content {
+  max-width: 1000px;
+  margin: 0 auto;
+}
+
+.story-content .lead {
+  font-size: 1.35rem;
+  color: var(--light-text);
+  margin-bottom: 3rem;
+  line-height: 1.8;
+}
+
+.story-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+  gap: 2.5rem;
+  margin-top: 3rem;
+}
+
+.story-point {
+  text-align: center;
+}
+
+.story-icon {
+  font-size: 4rem;
+  margin-bottom: 1.5rem;
+}
+
+.story-point h3 {
+  font-size: 1.5rem;
+  color: var(--text-color);
+  margin-bottom: 1rem;
+}
+
+.story-point p {
+  color: var(--light-text);
+  line-height: 1.8;
+}
+
+.values-section {
+  background-color: var(--light-bg);
+}
+
+.value-card {
+  text-align: center;
+  padding: 2.5rem;
+}
+
+.value-icon {
+  font-size: 3.5rem;
+  margin-bottom: 1rem;
+}
+
+.value-card h3 {
+  font-size: 1.5rem;
+  color: var(--text-color);
+  margin-bottom: 1rem;
+}
+
+.value-card p {
+  color: var(--light-text);
+  line-height: 1.8;
+}
+
+.team-section {
+  background: white;
+}
+
+.team-highlight {
+  background: var(--light-bg);
+  padding: 2.5rem;
+  border-radius: 8px;
+}
+
+.team-highlight h3 {
+  font-size: 1.5rem;
+  color: var(--text-color);
+  margin-bottom: 1.5rem;
+}
+
+.team-highlight p {
+  color: var(--light-text);
+  margin-bottom: 1.5rem;
+  line-height: 1.8;
+}
+
+.team-highlight ul {
+  list-style: none;
+  padding: 0;
+}
+
+.team-highlight ul li {
+  padding: 0.75rem 0;
+  color: var(--text-color);
+  padding-left: 1.5rem;
+  position: relative;
+  line-height: 1.6;
+}
+
+.team-highlight ul li::before {
+  content: "✓";
+  position: absolute;
+  left: 0;
+  color: var(--primary-color);
+  font-weight: bold;
+}
+
+.philosophy-section {
+  background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+  color: white;
+  padding: 80px 0;
+}
+
+.philosophy-section .section-title {
+  color: white;
+}
+
+.philosophy-content {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+  gap: 2rem;
+  margin-top: 3rem;
+}
+
+.philosophy-item {
+  background: rgba(255, 255, 255, 0.1);
+  padding: 2rem;
+  border-radius: 8px;
+  backdrop-filter: blur(10px);
+}
+
+.philosophy-item h3 {
+  font-size: 1.35rem;
+  margin-bottom: 1rem;
+  color: white;
+}
+
+.philosophy-item p {
+  line-height: 1.8;
+  opacity: 0.95;
+}
+
+.certifications-section {
+  background: white;
+}
+
+.cert-content {
+  max-width: 800px;
+  margin: 0 auto;
+}
+
+.cert-text {
+  font-size: 1.1rem;
+  color: var(--light-text);
+  line-height: 1.8;
+  margin-bottom: 2.5rem;
+  text-align: center;
+}
+
+.platform-logos {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 1rem;
+}
+
+.platform-badge {
+  background: var(--primary-color);
+  color: white;
+  padding: 12px 24px;
+  border-radius: 24px;
+  font-weight: 600;
+  font-size: 1rem;
+}
+
+.timeline-section {
+  background-color: var(--light-bg);
+  padding: 80px 0;
+}
+
+.timeline {
+  max-width: 800px;
+  margin: 3rem auto 0;
+  position: relative;
+}
+
+.timeline::before {
+  content: "";
+  position: absolute;
+  left: 50%;
+  top: 0;
+  bottom: 0;
+  width: 2px;
+  background: var(--primary-color);
+  transform: translateX(-50%);
+}
+
+.timeline-item {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 2rem;
+  margin-bottom: 3rem;
+  position: relative;
+}
+
+.timeline-item::before {
+  content: "";
+  position: absolute;
+  left: 50%;
+  top: 0;
+  width: 20px;
+  height: 20px;
+  background: var(--primary-color);
+  border: 4px solid var(--light-bg);
+  border-radius: 50%;
+  transform: translateX(-50%);
+  z-index: 1;
+}
+
+.timeline-item:nth-child(odd) .timeline-year {
+  text-align: right;
+  grid-column: 1;
+}
+
+.timeline-item:nth-child(odd) .timeline-content {
+  grid-column: 2;
+}
+
+.timeline-item:nth-child(even) .timeline-year {
+  text-align: left;
+  grid-column: 2;
+}
+
+.timeline-item:nth-child(even) .timeline-content {
+  grid-column: 1;
+  text-align: right;
+}
+
+.timeline-year {
+  font-size: 1.5rem;
+  font-weight: 700;
+  color: var(--primary-color);
+  padding-top: 0.25rem;
+}
+
+.timeline-content {
+  background: white;
+  padding: 1.5rem;
+  border-radius: 8px;
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.1);
+}
+
+.timeline-content h3 {
+  font-size: 1.25rem;
+  color: var(--text-color);
+  margin-bottom: 0.5rem;
+}
+
+.timeline-content p {
+  color: var(--light-text);
+  line-height: 1.6;
+}
+
+@media (max-width: 768px) {
+  .story-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .philosophy-content {
+    grid-template-columns: 1fr;
+  }
+
+  .timeline::before {
+    left: 20px;
+  }
+
+  .timeline-item {
+    grid-template-columns: 1fr;
+    padding-left: 50px;
+  }
+
+  .timeline-item::before {
+    left: 20px;
+  }
+
+  .timeline-item:nth-child(odd) .timeline-year,
+  .timeline-item:nth-child(even) .timeline-year {
+    text-align: left;
+    grid-column: 1;
+  }
+
+  .timeline-item:nth-child(odd) .timeline-content,
+  .timeline-item:nth-child(even) .timeline-content {
+    grid-column: 1;
+    text-align: left;
+  }
+}

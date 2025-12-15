@@ -1,0 +1,281 @@
+.page-hero {
+  background: linear-gradient(135deg, #2563eb 0%, #1e40af 100%);
+  color: white;
+  padding: 80px 0 60px;
+  text-align: center;
+}
+
+.page-hero h1 {
+  font-size: 3rem;
+  margin-bottom: 1rem;
+}
+
+.page-hero p {
+  font-size: 1.25rem;
+  opacity: 0.95;
+}
+
+.service-detail {
+  padding: 80px 0;
+}
+
+.alt-bg {
+  background-color: var(--light-bg);
+}
+
+.service-header {
+  margin-bottom: 3rem;
+  text-align: center;
+}
+
+.service-badge {
+  display: inline-block;
+  background-color: var(--accent-color);
+  color: white;
+  padding: 6px 16px;
+  border-radius: 20px;
+  font-size: 0.9rem;
+  font-weight: 600;
+  margin-bottom: 1rem;
+}
+
+.service-header h2 {
+  font-size: 2.5rem;
+  margin-bottom: 1rem;
+  color: var(--text-color);
+}
+
+.lead {
+  font-size: 1.25rem;
+  color: var(--light-text);
+  max-width: 800px;
+  margin: 0 auto;
+}
+
+.feature-box {
+  background: white;
+  padding: 2rem;
+  border-radius: 8px;
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.1);
+}
+
+.alt-bg .feature-box {
+  background: white;
+}
+
+.feature-box h3 {
+  font-size: 1.5rem;
+  margin-bottom: 1rem;
+  color: var(--text-color);
+}
+
+.feature-box p {
+  color: var(--light-text);
+  line-height: 1.8;
+}
+
+.capabilities {
+  margin-top: 3rem;
+  background: var(--light-bg);
+  padding: 2.5rem;
+  border-radius: 8px;
+}
+
+.capabilities h3 {
+  font-size: 1.75rem;
+  margin-bottom: 1.5rem;
+  color: var(--text-color);
+}
+
+.capabilities ul {
+  list-style: none;
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+  gap: 1rem;
+}
+
+.capabilities ul li {
+  padding: 0.75rem;
+  color: var(--light-text);
+  line-height: 1.8;
+}
+
+.capabilities ul li strong {
+  color: var(--text-color);
+  display: block;
+  margin-bottom: 0.25rem;
+}
+
+.process-steps {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+  gap: 2rem;
+  margin-bottom: 3rem;
+}
+
+.step {
+  text-align: center;
+}
+
+.step-number {
+  width: 60px;
+  height: 60px;
+  background: var(--primary-color);
+  color: white;
+  border-radius: 50%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 1.5rem;
+  font-weight: 700;
+  margin: 0 auto 1rem;
+}
+
+.step h3 {
+  font-size: 1.25rem;
+  margin-bottom: 0.5rem;
+  color: var(--text-color);
+}
+
+.step p {
+  color: var(--light-text);
+  font-size: 0.95rem;
+}
+
+.platforms {
+  background: white;
+  padding: 2.5rem;
+  border-radius: 8px;
+}
+
+.platforms h3 {
+  font-size: 1.75rem;
+  margin-bottom: 1.5rem;
+  text-align: center;
+  color: var(--text-color);
+}
+
+.platform-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(150px, 1fr));
+  gap: 1.5rem;
+  text-align: center;
+}
+
+.platform-item {
+  padding: 1.5rem;
+  background: var(--light-bg);
+  border-radius: 8px;
+}
+
+.platform-item strong {
+  display: block;
+  font-size: 1.25rem;
+  color: var(--text-color);
+  margin-bottom: 0.5rem;
+}
+
+.platform-item p {
+  color: var(--light-text);
+  font-size: 0.9rem;
+}
+
+.porting-box {
+  background: white;
+  padding: 2rem;
+  border-radius: 8px;
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.1);
+}
+
+.porting-box h3 {
+  font-size: 1.5rem;
+  margin-bottom: 1.5rem;
+  color: var(--text-color);
+}
+
+.checklist {
+  list-style: none;
+}
+
+.checklist li {
+  padding: 0.75rem 0;
+  color: var(--text-color);
+  font-size: 1.05rem;
+  line-height: 1.8;
+}
+
+.highlight-box {
+  background: var(--light-bg);
+  padding: 1.5rem;
+  border-radius: 8px;
+  border-left: 4px solid var(--primary-color);
+  margin-top: 1.5rem;
+  font-style: italic;
+  color: var(--text-color);
+}
+
+.engagement-models {
+  background: white;
+}
+
+.engagement-card {
+  text-align: center;
+}
+
+.engagement-card h3 {
+  font-size: 1.5rem;
+  color: var(--text-color);
+  margin-bottom: 0.5rem;
+}
+
+.priority-badge {
+  display: inline-block;
+  background: #10b981;
+  color: white;
+  padding: 4px 12px;
+  border-radius: 12px;
+  font-size: 0.8rem;
+  font-weight: 600;
+  margin-bottom: 0.5rem;
+}
+
+.engagement-card p {
+  color: var(--light-text);
+}
+
+.process-info {
+  margin-top: 3rem;
+  background: var(--light-bg);
+  padding: 2.5rem;
+  border-radius: 8px;
+}
+
+.process-info h3 {
+  font-size: 1.75rem;
+  margin-bottom: 1.5rem;
+  color: var(--text-color);
+}
+
+.process-info p {
+  color: var(--light-text);
+  line-height: 2;
+  margin-bottom: 0.75rem;
+}
+
+.process-info p strong {
+  color: var(--text-color);
+}
+
+@media (max-width: 768px) {
+  .page-hero h1 {
+    font-size: 2rem;
+  }
+
+  .service-header h2 {
+    font-size: 2rem;
+  }
+
+  .process-steps {
+    grid-template-columns: 1fr;
+  }
+}
