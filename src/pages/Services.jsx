@@ -40,10 +40,10 @@ const Services = () => {
 
           <div className="grid grid-2">
             <div className="feature-box">
-              <h3>🛡️ Security First</h3>
+              <h3>🎯 Game-First Approach</h3>
               <p>
-                5 years of proven live service experience. We partner with chain
-                developers for rigorous code reviews and audits.
+                We build fun games that happen to use blockchain, not just
+                financial tools.
               </p>
             </div>
 
@@ -56,50 +56,20 @@ const Services = () => {
             </div>
 
             <div className="feature-box">
-              <h3>🎯 Game-First Approach</h3>
+              <h3>🛡️ Security First</h3>
               <p>
-                We build fun games that happen to use blockchain, not just
-                financial tools.
+                5 years of proven live service experience. We partner with chain
+                developers for rigorous code reviews and audits.
               </p>
             </div>
 
             <div className="feature-box">
-              <h3>💰 Cost-Efficient</h3>
+              <h3>📝 Smart Contract Development</h3>
               <p>
-                Custom indexing solutions to reduce third-party service costs
-                while maintaining performance.
+                Custom smart contract design and deployment. Secure, audited,
+                and optimized for production environments.
               </p>
             </div>
-          </div>
-
-          <div className="capabilities">
-            <h3>Capabilities</h3>
-            <ul>
-              <li>
-                <strong>Smart Contract Integration:</strong> ERC-1155, ERC-20,
-                ERC-721, KAP20
-              </li>
-              <li>
-                <strong>GameFi & DeFi Mechanics:</strong> Yield farming,
-                staking, NFT mechanics
-              </li>
-              <li>
-                <strong>Custom Indexing:</strong> Cost-effective solutions for
-                blockchain data
-              </li>
-              <li>
-                <strong>Wallet Connectivity:</strong> Metamask, Bitkub Next, and
-                major providers
-              </li>
-              <li>
-                <strong>Infrastructure:</strong> Self-hosted RPCs and Alchemy
-                integration
-              </li>
-              <li>
-                <strong>Multi-Chain Support:</strong> Bitkub Chain, Ethereum,
-                BSC, Polygon, Arbitrum, Optimism
-              </li>
-            </ul>
           </div>
         </div>
       </section>
@@ -157,7 +127,7 @@ const Services = () => {
               </div>
               <div className="platform-item">
                 <strong>PC</strong>
-                <p>Steam, Epic Games</p>
+                <p>Steam</p>
               </div>
               <div className="platform-item">
                 <strong>Console</strong>
@@ -202,11 +172,11 @@ const Services = () => {
               <p>
                 Our team has successfully partnered with major studios on
                 various projects, handling backend development and technical
-                implementation under strict NDAs.
+                implementation.
               </p>
               <p className="highlight-box">
                 "We adapt our processes to match your team's workflow, ensuring
-                smooth collaboration across time zones."
+                smooth collaboration"
               </p>
             </div>
           </div>
@@ -297,7 +267,7 @@ const Services = () => {
               <h3>Platform Porting</h3>
               <ul className="checklist">
                 <li>✓ Mobile to PC/Console</li>
-                <li>✓ PC to Console (Xbox, PlayStation, Switch)</li>
+                <li>✓ PC to Console (Xbox, PlayStation)</li>
                 <li>✓ Native to WebGL</li>
                 <li>✓ Cross-platform optimization</li>
               </ul>
@@ -309,6 +279,55 @@ const Services = () => {
                 <li>✓ Memory management and profiling</li>
                 <li>✓ Rendering pipeline optimization</li>
                 <li>✓ Load time reduction</li>
+              </ul>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      {/* Gamification */}
+      <section id="gamification" className="section service-detail alt-bg">
+        <div className="container">
+          <div className="service-header">
+            <span className="service-badge">🎪 Gamification</span>
+            <h2>Gamification Solutions</h2>
+            <p className="lead">
+              Transform user engagement with game mechanics and rewards systems
+            </p>
+          </div>
+
+          <div className="grid grid-2">
+            <div>
+              <h3>🌐 Web2 Gamification</h3>
+              <p>
+                Integrate game mechanics into social platforms and traditional
+                apps. Drive engagement, loyalty, and user retention through
+                proven gamification strategies.
+              </p>
+              <ul className="checklist">
+                <li>
+                  ✓ Platform Integration (social platforms, messaging apps)
+                </li>
+                <li>✓ Point & Reward Systems</li>
+                <li>✓ Leaderboards & Competitions</li>
+                <li>✓ Progress Tracking & Achievements</li>
+                <li>✓ User Engagement Analytics</li>
+              </ul>
+            </div>
+
+            <div>
+              <h3>⛓️ Web3 Gamification</h3>
+              <p>
+                Leverage blockchain for transparent, tokenized rewards. Users
+                gain actual ownership of digital assets while enjoying engaging
+                game mechanics.
+              </p>
+              <ul className="checklist">
+                <li>✓ KUB Wallet Integration on Bitkub Chain</li>
+                <li>✓ Tokenized Rewards & NFT Systems</li>
+                <li>✓ User Onboarding & Security</li>
+                <li>✓ DeFi & Yield Opportunities</li>
+                <li>✓ Cross-Platform Token Economics</li>
               </ul>
             </div>
           </div>
@@ -376,7 +395,7 @@ const Services = () => {
             <h2>Ready to Start Your Project?</h2>
             <p>Let's discuss how we can help bring your vision to life</p>
             <Link to="/contact" className="btn btn-primary large-btn">
-              Get a Quote
+              Get in touch
             </Link>
           </div>
         </div>

@@ -51,7 +51,7 @@ const Footer = () => {
 
           <div className="footer-section">
             <h4>Connect</h4>
-            <p>Email: contact@x10games.com</p>
+            <p>Email: contact@x10studio.com</p>
             <p>Available for all time zones</p>
           </div>
         </div>

@@ -19,7 +19,7 @@ const Home = () => {
             </p>
             <div className="hero-actions">
               <Link to="/contact" className="btn btn-primary">
-                Get a Quote
+                Get in touch
               </Link>
               <Link to="/portfolio" className="btn btn-secondary">
                 View Portfolio
@@ -51,13 +51,13 @@ const Home = () => {
             needs
           </p>
 
-          <div className="grid grid-3">
+          <div className="grid grid-4">
             <div className="card service-card">
               <div className="service-icon">🎮</div>
               <h3>Web3 & Blockchain Games</h3>
               <p>
-                7 years of blockchain expertise. ERC-1155, KAP20, custom
-                indexing, and GameFi integration.
+                7 years of blockchain expertise. ERC-1155, KAP20, and GameFi
+                integration.
               </p>
               <Link to="/services#web3" className="learn-more">
                 Learn More →
@@ -84,6 +84,18 @@ const Home = () => {
                 Unity, C#, and custom architectures.
               </p>
               <Link to="/services#co-dev" className="learn-more">
+                Learn More →
+              </Link>
+            </div>
+
+            <div className="card service-card">
+              <div className="service-icon">🎪</div>
+              <h3>Gamification Solutions</h3>
+              <p>
+                Transform user engagement with game mechanics and rewards. Web2
+                and Web3 options with KUB Wallet integration.
+              </p>
+              <Link to="/services#gamification" className="learn-more">
                 Learn More →
               </Link>
             </div>
@@ -189,8 +201,7 @@ const Home = () => {
                   <strong>Standards:</strong> ERC-20, ERC-721, ERC-1155, KAP20
                 </li>
                 <li>
-                  <strong>Infrastructure:</strong> Self-hosted RPCs, Alchemy,
-                  Custom Indexing
+                  <strong>Infrastructure:</strong> Self-hosted RPCs, Alchemy
                 </li>
               </ul>
             </div>

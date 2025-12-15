@@ -1,30 +1,7 @@
-import React, { useState } from "react";
+import React from "react";
 import "./Contact.css";
 
 const Contact = () => {
-  const [formData, setFormData] = useState({
-    name: "",
-    company: "",
-    email: "",
-    projectType: "",
-    budget: "",
-    message: "",
-  });
-
-  const handleChange = (e) => {
-    setFormData({
-      ...formData,
-      [e.target.name]: e.target.value,
-    });
-  };
-
-  const handleSubmit = (e) => {
-    e.preventDefault();
-    // In a real implementation, this would send to a backend
-    console.log("Form submitted:", formData);
-    alert("Thank you for your inquiry! We will get back to you soon.");
-  };
-
   return (
     <div className="contact-page">
       {/* Hero */}
@@ -44,103 +21,52 @@ const Contact = () => {
           <div className="contact-grid">
             {/* Contact Form */}
             <div className="contact-form-wrapper">
-              <h2>Send Us a Message</h2>
-              <form onSubmit={handleSubmit} className="contact-form">
-                <div className="form-group">
-                  <label htmlFor="name">Name *</label>
-                  <input
-                    type="text"
-                    id="name"
-                    name="name"
-                    value={formData.name}
-                    onChange={handleChange}
-                    required
-                    placeholder="Your name"
-                  />
-                </div>
+              <h2>Let's Start a Conversation</h2>
 
-                <div className="form-group">
-                  <label htmlFor="company">Company</label>
-                  <input
-                    type="text"
-                    id="company"
-                    name="company"
-                    value={formData.company}
-                    onChange={handleChange}
-                    placeholder="Your company name"
-                  />
-                </div>
-
-                <div className="form-group">
-                  <label htmlFor="email">Email *</label>
-                  <input
-                    type="email"
-                    id="email"
-                    name="email"
-                    value={formData.email}
-                    onChange={handleChange}
-                    required
-                    placeholder="your.email@example.com"
-                  />
-                </div>
-
-                <div className="form-group">
-                  <label htmlFor="projectType">Project Type</label>
-                  <select
-                    id="projectType"
-                    name="projectType"
-                    value={formData.projectType}
-                    onChange={handleChange}
+              {/* Quick Contact Options */}
+              <div className="quick-contact">
+                <p className="quick-contact-label">Reach us instantly via:</p>
+                <div className="quick-contact-buttons">
+                  <a
+                    href="mailto:contact@x10studio.com"
+                    className="quick-btn email-btn"
                   >
-                    <option value="">Select a project type</option>
-                    <option value="web3">Web3 & Blockchain Game</option>
-                    <option value="game-dev">
-                      Full-Cycle Game Development
-                    </option>
-                    <option value="co-dev">Co-Development</option>
-                    <option value="staff-aug">Staff Augmentation</option>
-                    <option value="porting">Porting & Optimization</option>
-                    <option value="liveops">LiveOps & Economy Design</option>
-                    <option value="art">Art & Animation</option>
-                    <option value="other">Other</option>
-                  </select>
-                </div>
-
-                <div className="form-group">
-                  <label htmlFor="budget">Budget Range</label>
-                  <select
-                    id="budget"
-                    name="budget"
-                    value={formData.budget}
-                    onChange={handleChange}
+                    <span className="quick-icon">📧</span>
+                    <span>Email</span>
+                  </a>
+                  <a
+                    href="https://line.me/ti/p/~@x10studio"
+                    target="_blank"
+                    rel="noopener noreferrer"
+                    className="quick-btn line-btn"
                   >
-                    <option value="">Select budget range</option>
-                    <option value="under-50k">Under $50,000</option>
-                    <option value="50k-100k">$50,000 - $100,000</option>
-                    <option value="100k-250k">$100,000 - $250,000</option>
-                    <option value="250k-500k">$250,000 - $500,000</option>
-                    <option value="500k-plus">$500,000+</option>
-                    <option value="not-sure">Not sure yet</option>
-                  </select>
+                    <span className="quick-icon">💬</span>
+                    <span>LINE</span>
+                  </a>
+                  <a
+                    href="https://t.me/x10studio"
+                    target="_blank"
+                    rel="noopener noreferrer"
+                    className="quick-btn telegram-btn"
+                  >
+                    <span className="quick-icon">✈️</span>
+                    <span>Telegram</span>
+                  </a>
                 </div>
+              </div>
 
-                <div className="form-group">
-                  <label htmlFor="message">Project Details *</label>
-                  <textarea
-                    id="message"
-                    name="message"
-                    value={formData.message}
-                    onChange={handleChange}
-                    required
-                    rows="6"
-                    placeholder="Tell us about your project, timeline, and any specific requirements..."
-                  ></textarea>
-                </div>
+              <div className="contact-divider">
+                <span>or schedule a meeting</span>
+              </div>
 
-                <button type="submit" className="btn btn-primary submit-btn">
-                  Send Message
-                </button>
-              </form>
+              {/* Calendly Popup Link */}
+              <a
+                href="https://calendly.com/admin-x10/30min"
+                className="btn btn-primary calendly-popup"
+                style={{ display: "inline-block", marginTop: "1rem" }}
+              >
+                📅 Book a Meeting with Calendly
+              </a>
             </div>
 
             {/* Contact Info */}
@@ -151,7 +77,7 @@ const Contact = () => {
                 <div className="info-icon">📧</div>
                 <div className="info-content">
                   <h3>Email</h3>
-                  <p>contact@x10games.com</p>
+                  <p>contact@x10studio.com</p>
                 </div>
               </div>
 

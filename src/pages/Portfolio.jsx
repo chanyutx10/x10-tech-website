@@ -28,13 +28,14 @@ const Portfolio = () => {
         "Production-ready security",
       ],
       techStack: [
-        "Unity",
+        "Unity3D",
         "WebGL",
         "C#",
         "Solidity",
-        "Bitkub Chain (KAP20)",
-        "Custom Indexing",
+        "Bitkub Chain",
         "Web3.js",
+        "MongoDB",
+        "Golang",
       ],
     },
     {
@@ -58,12 +59,13 @@ const Portfolio = () => {
         "Xbox One",
       ],
       techStack: [
-        "Unity",
+        "Unity3D",
         "C#",
         "Xbox One SDK",
         "Steam SDK",
         "Physics Engine",
-        "[Platform: Add other tech]",
+        "Switch",
+        "Playstation",
       ],
     },
     {
@@ -80,18 +82,8 @@ const Portfolio = () => {
         "2.5D Art Pipeline",
         "Xbox Live Arcade",
       ],
-      highlights: [
-        "Xbox Live Arcade",
-        "Console-quality 2.5D",
-        "Hardcore action",
-      ],
-      techStack: [
-        "[Platform: Add engine]",
-        "C++",
-        "Xbox 360 SDK",
-        "2.5D Rendering Pipeline",
-        "[Platform: Add other tech]",
-      ],
+      highlights: ["Xbox Live Arcade", "Hardcore action", "Megaman Inspired"],
+      techStack: ["XNA Frameork", "Xbox 360 SDK", "2.5D Rendering"],
     },
     {
       title: "Pandora Hunter",
@@ -113,12 +105,14 @@ const Portfolio = () => {
         "Gacha mechanics",
       ],
       techStack: [
-        "[Platform: Add engine - likely Unity]",
+        "Unity3D",
         "C#",
         "Custom Networking Backend",
-        "iOS/Android SDK",
+        "iOS",
+        "Android",
         "LiveOps System",
-        "[Platform: Add database/backend tech]",
+        "Golang",
+        "MongoDB",
       ],
     },
     {
@@ -140,13 +134,7 @@ const Portfolio = () => {
         "Realistic puzzle feel",
         "Mobile optimized",
       ],
-      techStack: [
-        "[Platform: Add engine - likely Unity]",
-        "C#",
-        "iOS/Android SDK",
-        "Touch Physics System",
-        "[Platform: Add other tech]",
-      ],
+      techStack: ["Native iOS and Anroid", "Touch Physics System"],
     },
   ];
 

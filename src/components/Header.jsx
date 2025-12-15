@@ -57,7 +57,7 @@ const Header = () => {
                 className="btn btn-primary cta-btn"
                 onClick={() => setIsMenuOpen(false)}
               >
-                Get a Quote
+                Get in touch
               </Link>
             </li>
           </ul>
